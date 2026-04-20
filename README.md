@@ -99,7 +99,7 @@ If you use this code, please cite:
 @article{manufacai2026,
   title   = {ManufacAI: A Multi-Agent LLM Framework with Closed-Form Analytical
              Engineering Tools for Automated Manufacturing Line Analysis},
-  author  = {El Baz, Hicham and others},
+  author  = {El Baz, Hicham},
   note    = {Manuscript in preparation},
   year    = {2026}
 }
