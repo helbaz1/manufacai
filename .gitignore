@@ -1,0 +1,68 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+credentials*
+
+# API keys / config overrides
+config.local.py
+settings.local.*
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Results / logs / cached runs
+*.log
+logs/
+results/
+benchmark_*.json
+*_results.json
+evaluation/results/
+manufacturing_agents/evaluation/results/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Paper-internal assets (not for public repo)
+paper/
+figures/
+*.tex
+*.aux
+*.bbl
+*.blg
+
+# Binaries / local tooling
+ngrok.exe
+*.exe
+start_*.bat
+start_*.sh
+server*.log
+
+# Output scratch
+nonascii*.txt
+test_run_output.txt

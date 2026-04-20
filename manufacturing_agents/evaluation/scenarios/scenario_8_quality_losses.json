@@ -1,0 +1,38 @@
+{
+  "scenario_id": "S8",
+  "name": "4-Station with Quality Losses",
+  "description": "Isolates quality-induced throughput loss. Quality rates range from 0.90 to 0.98 across stations, creating cascading effective throughput reduction. Tests whether agents correctly model quality impact on downstream flow and OEE.",
+  "difficulty": "hard",
+  "stations": [
+    {
+      "station_id": "WS1", "name": "Forming",
+      "processing_time_mean": 240, "processing_time_std": 60,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 0.95
+    },
+    {
+      "station_id": "WS2", "name": "Machining",
+      "processing_time_mean": 210, "processing_time_std": 42,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 0.98
+    },
+    {
+      "station_id": "WS3", "name": "Coating",
+      "processing_time_mean": 300, "processing_time_std": 90,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 0.90
+    },
+    {
+      "station_id": "WS4", "name": "Packaging",
+      "processing_time_mean": 180, "processing_time_std": 36,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 0.97
+    }
+  ],
+  "arrival_rate": 12,
+  "target_throughput": 78,
+  "target_lead_time": 2.0,
+  "max_wip": 25,
+  "shift_hours": 8,
+  "shifts_per_day": 2
+}

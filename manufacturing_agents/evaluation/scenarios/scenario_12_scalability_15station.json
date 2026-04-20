@@ -1,0 +1,104 @@
+{
+  "scenario_id": "S12",
+  "name": "15-Station Automotive Assembly (Scalability)",
+  "description": "15-station automotive sub-assembly line for scalability testing. Includes welding and heat treatment bottlenecks with parallel machines, multiple breakdown-prone stations, and quality inspection points across the line.",
+  "difficulty": "hard",
+  "stations": [
+    {
+      "station_id": "WS1", "name": "Stamping",
+      "processing_time_mean": 240, "processing_time_std": 36,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS2", "name": "Deburring",
+      "processing_time_mean": 180, "processing_time_std": 18,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS3", "name": "Welding A",
+      "processing_time_mean": 360, "processing_time_std": 54,
+      "num_machines": 1, "mtbf": 50, "mttr": 2,
+      "operators_per_machine": 1, "quality_rate": 0.97
+    },
+    {
+      "station_id": "WS4", "name": "Welding B",
+      "processing_time_mean": 300, "processing_time_std": 45,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS5", "name": "Grinding",
+      "processing_time_mean": 200, "processing_time_std": 30,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS6", "name": "Heat Treatment",
+      "processing_time_mean": 400, "processing_time_std": 40,
+      "num_machines": 2, "mtbf": 70, "mttr": 1.5,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS7", "name": "Machining A",
+      "processing_time_mean": 280, "processing_time_std": 42,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS8", "name": "Machining B",
+      "processing_time_mean": 320, "processing_time_std": 48,
+      "num_machines": 1, "mtbf": 80, "mttr": 2,
+      "operators_per_machine": 1, "quality_rate": 0.96
+    },
+    {
+      "station_id": "WS9", "name": "Surface Treatment",
+      "processing_time_mean": 250, "processing_time_std": 25,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS10", "name": "Inspection",
+      "processing_time_mean": 150, "processing_time_std": 15,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 0.98
+    },
+    {
+      "station_id": "WS11", "name": "Sub-Assembly A",
+      "processing_time_mean": 220, "processing_time_std": 33,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS12", "name": "Sub-Assembly B",
+      "processing_time_mean": 280, "processing_time_std": 42,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS13", "name": "Final Assembly",
+      "processing_time_mean": 350, "processing_time_std": 52.5,
+      "num_machines": 1, "mtbf": 60, "mttr": 1.5,
+      "operators_per_machine": 1, "quality_rate": 0.97
+    },
+    {
+      "station_id": "WS14", "name": "Testing",
+      "processing_time_mean": 200, "processing_time_std": 20,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS15", "name": "Packaging",
+      "processing_time_mean": 120, "processing_time_std": 12,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    }
+  ],
+  "arrival_rate": 6,
+  "target_throughput": 48,
+  "target_lead_time": 1.5,
+  "max_wip": 50,
+  "shift_hours": 8,
+  "shifts_per_day": 2
+}

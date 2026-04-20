@@ -1,0 +1,74 @@
+{
+  "scenario_id": "S11",
+  "name": "10-Station Electronics Assembly (Scalability)",
+  "description": "10-station electronics assembly line for scalability testing. Includes SMT placement bottleneck, AOI inspection with quality rejection, and realistic breakdown patterns at soldering and assembly stations.",
+  "difficulty": "hard",
+  "stations": [
+    {
+      "station_id": "WS1", "name": "PCB Loading",
+      "processing_time_mean": 180, "processing_time_std": 18,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS2", "name": "SMT Placement",
+      "processing_time_mean": 300, "processing_time_std": 45,
+      "num_machines": 1, "mtbf": 60, "mttr": 2,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS3", "name": "Reflow Soldering",
+      "processing_time_mean": 240, "processing_time_std": 24,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS4", "name": "Inspection AOI",
+      "processing_time_mean": 120, "processing_time_std": 12,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 0.97
+    },
+    {
+      "station_id": "WS5", "name": "Through-Hole Insert",
+      "processing_time_mean": 200, "processing_time_std": 30,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS6", "name": "Wave Soldering",
+      "processing_time_mean": 250, "processing_time_std": 25,
+      "num_machines": 1, "mtbf": 80, "mttr": 1.5,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS7", "name": "ICT Testing",
+      "processing_time_mean": 150, "processing_time_std": 22.5,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 0.98
+    },
+    {
+      "station_id": "WS8", "name": "Conformal Coating",
+      "processing_time_mean": 180, "processing_time_std": 18,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS9", "name": "Final Assembly",
+      "processing_time_mean": 220, "processing_time_std": 33,
+      "num_machines": 1, "mtbf": 100, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS10", "name": "Functional Test",
+      "processing_time_mean": 160, "processing_time_std": 16,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    }
+  ],
+  "arrival_rate": 8,
+  "target_throughput": 64,
+  "target_lead_time": 1.5,
+  "max_wip": 40,
+  "shift_hours": 8,
+  "shifts_per_day": 1
+}

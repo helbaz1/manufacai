@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S9",
+  "name": "6-Station Combined Stress",
+  "description": "The most demanding scenario. Combines active breakdowns (WS2, WS4), quality losses (WS1 Q=0.92, WS3 Q=0.95, WS5 Q=0.93), high CV (WS1, WS3 CV=0.40), and near-capacity operation. Tests simultaneous handling of multiple degradation mechanisms.",
+  "difficulty": "very_hard",
+  "stations": [
+    {
+      "station_id": "WS1", "name": "Stamping",
+      "processing_time_mean": 210, "processing_time_std": 84,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 0.92
+    },
+    {
+      "station_id": "WS2", "name": "CNC Turning",
+      "processing_time_mean": 240, "processing_time_std": 48,
+      "num_machines": 1, "mtbf": 60, "mttr": 2,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS3", "name": "Heat Treatment",
+      "processing_time_mean": 330, "processing_time_std": 132,
+      "num_machines": 2, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 0.95
+    },
+    {
+      "station_id": "WS4", "name": "Grinding",
+      "processing_time_mean": 300, "processing_time_std": 60,
+      "num_machines": 1, "mtbf": 75, "mttr": 1.5,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS5", "name": "Deburring",
+      "processing_time_mean": 270, "processing_time_std": 54,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 0.93
+    },
+    {
+      "station_id": "WS6", "name": "Final Inspection",
+      "processing_time_mean": 180, "processing_time_std": 54,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    }
+  ],
+  "arrival_rate": 12,
+  "target_throughput": 78,
+  "target_lead_time": 2.5,
+  "max_wip": 35,
+  "shift_hours": 8,
+  "shifts_per_day": 2
+}

@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S7",
+  "name": "5-Station with Active Breakdowns",
+  "description": "Isolates the effect of machine breakdowns on effective capacity. M2 and M4 have realistic failure rates (MTBF=50h, 40h). M3 has parallel machines (c=2). Tests whether agents correctly distinguish availability loss from utilization.",
+  "difficulty": "hard",
+  "stations": [
+    {
+      "station_id": "WS1", "name": "Machining",
+      "processing_time_mean": 180, "processing_time_std": 36,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS2", "name": "Assembly",
+      "processing_time_mean": 240, "processing_time_std": 48,
+      "num_machines": 1, "mtbf": 50, "mttr": 2,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS3", "name": "Welding",
+      "processing_time_mean": 360, "processing_time_std": 72,
+      "num_machines": 2, "mtbf": 80, "mttr": 1.5,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS4", "name": "Polishing",
+      "processing_time_mean": 210, "processing_time_std": 42,
+      "num_machines": 1, "mtbf": 40, "mttr": 2.5,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    },
+    {
+      "station_id": "WS5", "name": "Inspection",
+      "processing_time_mean": 270, "processing_time_std": 54,
+      "num_machines": 1, "mtbf": 9999, "mttr": 1,
+      "operators_per_machine": 1, "quality_rate": 1.0
+    }
+  ],
+  "arrival_rate": 12,
+  "target_throughput": 96,
+  "target_lead_time": 1.5,
+  "max_wip": 30,
+  "shift_hours": 8,
+  "shifts_per_day": 2
+}

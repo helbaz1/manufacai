@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S10",
+  "name": "5-Station Published Benchmark (Automotive)",
+  "description": "Realistic automotive component assembly line with parameters spanning the operational ranges reported in the BAP literature (Kassoul et al., 2023; Romero-Silva et al., 2021). Features breakdowns at all stations (MTBF 60-200h, availability 0.976-0.998) and quality losses (Q 0.96-0.99). Tests system on industry-representative conditions with coupled degradation mechanisms.",
+  "difficulty": "hard",
+  "stations": [
+    {
+      "station_id": "WS1", "name": "Press Forming",
+      "processing_time_mean": 240, "processing_time_std": 48,
+      "num_machines": 1, "mtbf": 120, "mttr": 1.0,
+      "operators_per_machine": 1, "quality_rate": 0.98
+    },
+    {
+      "station_id": "WS2", "name": "CNC Machining",
+      "processing_time_mean": 300, "processing_time_std": 90,
+      "num_machines": 1, "mtbf": 60, "mttr": 1.5,
+      "operators_per_machine": 1, "quality_rate": 0.97
+    },
+    {
+      "station_id": "WS3", "name": "Welding Cell",
+      "processing_time_mean": 210, "processing_time_std": 42,
+      "num_machines": 1, "mtbf": 200, "mttr": 0.5,
+      "operators_per_machine": 1, "quality_rate": 0.99
+    },
+    {
+      "station_id": "WS4", "name": "Assembly",
+      "processing_time_mean": 270, "processing_time_std": 81,
+      "num_machines": 1, "mtbf": 80, "mttr": 2.0,
+      "operators_per_machine": 1, "quality_rate": 0.96
+    },
+    {
+      "station_id": "WS5", "name": "Final Test",
+      "processing_time_mean": 180, "processing_time_std": 36,
+      "num_machines": 1, "mtbf": 150, "mttr": 0.5,
+      "operators_per_machine": 1, "quality_rate": 0.99
+    }
+  ],
+  "arrival_rate": 10,
+  "target_throughput": 72,
+  "target_lead_time": 2.0,
+  "max_wip": 25,
+  "shift_hours": 8,
+  "shifts_per_day": 2
+}
