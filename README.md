@@ -15,7 +15,7 @@ ManufacAI orchestrates a team of specialist LLM agents that collaborate with clo
 
 The framework is **model-agnostic**: any tool-capable chat LLM may be plugged into the orchestrator and sub-agents through the configuration module. The reported experiments use a two-tier configuration (a higher-capability model for orchestration and simulation; a lighter model for the analytical sub-agents).
 
-> **Note on the reference implementation.** The code in this repository uses one concrete LLM provider SDK so that the benchmark results reported in the paper are exactly reproducible. The architecture itself — orchestrator, specialist sub-agents, closed-form analytical tools, validation loop — is independent of the provider and can be adapted to any tool-calling chat LLM by substituting the client in `manufacturing_agents/agents/base_agent.py` and updating `config.py`.
+> **Note on the reference implementation.** The code in this repository uses one concrete LLM provider SDK so that the benchmark results reported in the paper are exactly reproducible. The architecture itself orchestrator, specialist sub-agents, closed-form analytical tools, validation loop is independent of the provider and can be adapted to any tool-calling chat LLM by substituting the client in `manufacturing_agents/agents/base_agent.py` and updating `config.py`.
 
 ---
 
