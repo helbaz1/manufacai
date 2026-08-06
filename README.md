@@ -2,11 +2,10 @@
 
 **A Multi-Agent LLM Framework with Closed-Form Analytical Engineering Tools for Automated Manufacturing Line Analysis**
 
-This repository contains the reference implementation, agent prompts, analytical tools, and benchmark scenarios accompanying a manuscript in preparation: *ManufacAI: A Multi-Agent LLM Framework with Closed-Form Analytical Engineering Tools for Automated Manufacturing Line Analysis*.
+This repository contains the reference implementation, agent prompts, analytical tools, and benchmark scenarios accompanying a manuscript in preparation: *ManufacAI: A Tool-Grounded Multi-Agent LLM Workflow for Manufacturing Line Decision Support*.
 
 **Author:** Hicham El Baz
 **Affiliation:** School of Systems Science and Industrial Engineering, Binghamton University
-*(Additional contributors to be added.)*
 
 ---
 
@@ -79,31 +78,7 @@ pip install -r manufacturing_agents/requirements.txt
 
 Benchmark scenarios S7–S12 are provided under `manufacturing_agents/evaluation/scenarios/`. Natural-language test inputs (NL-1..NL-5) are documented in [`NL_Test_Scenarios.md`](NL_Test_Scenarios.md) and can be passed directly to `api.run_analysis()`.
 
-The main reproduction entry points are:
 
-- `manufacturing_agents/evaluation/benchmark.py` — benchmark runner for the four evaluated methods (No Tools, Single Agent, Multi-Agent, NL Extraction)
-- `manufacturing_agents/evaluation/stat_analysis.py` — Friedman, Wilcoxon, Cliff's delta, and bootstrap 95% CIs
-- `manufacturing_agents/evaluation/generate_figures_caie.py` — regenerates the CAIE-style figures
-
-See the docstring at the top of each script for exact usage.
-
-*Approximate cost.* Per-scenario runtime is on the order of 60–90 seconds under the default two-tier model configuration. The full 20-replication evaluation across all methods and scenarios costs roughly USD 80 in LLM API fees at the provider rates current at the time of submission; this is a planning estimate rather than a fixed figure.
-
----
-
-## Citation
-
-If you use this code, please cite:
-
-```bibtex
-@article{manufacai2026,
-  title   = {ManufacAI: A Multi-Agent LLM Framework with Closed-Form Analytical
-             Engineering Tools for Automated Manufacturing Line Analysis},
-  author  = {El Baz, Hicham},
-  note    = {Manuscript in preparation},
-  year    = {2026}
-}
-```
 
 ---
 
