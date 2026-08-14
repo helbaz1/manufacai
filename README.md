@@ -41,7 +41,6 @@ manufacturing_agents/
 ├── evaluation/
 │   ├── benchmark.py           # Core benchmarking framework
 │   ├── stat_analysis.py       # Friedman, Wilcoxon, Cliff's delta, bootstrap
-│   ├── generate_figures_caie.py
 │   └── scenarios/             # Benchmark scenario JSONs (S7–S12)
 ├── api.py             # Public API: run_analysis()
 ├── config.py          # Model & runtime configuration (edit to plug in any LLM)
