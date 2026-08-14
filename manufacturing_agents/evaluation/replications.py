@@ -1,8 +1,5 @@
 """Replicated benchmark runs with confidence intervals.
 
-Runs each method N times per scenario to measure LLM non-determinism
-and produce statistically rigorous results for the paper.
-
 Usage:
     python -m manufacturing_agents.evaluation.replications --runs 5 --scenarios S1 S3
     python -m manufacturing_agents.evaluation.replications --runs 10 --methods multi_agent single_agent
