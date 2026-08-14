@@ -4,12 +4,6 @@ This experiment evaluates all four system configurations (multi-agent, single-ag
 rule-based, no-tools) across six noise scenarios (N1–N6), measuring how accuracy
 degrades as environmental uncertainty increases.
 
-Key contributions for the paper:
-1. Demonstrates that multi-agent maintains accuracy under noise where others fail
-2. Quantifies the value of LLM over rule-based under ambiguous/noisy conditions
-3. Generates data for the degradation curves (Figure: Accuracy vs. Noise Level)
-4. Measures decision variance across multiple runs per noise scenario
-
 Usage:
     python -m manufacturing_agents.evaluation.robustness --api-key sk-ant-...
     python -m manufacturing_agents.evaluation.robustness --replications 10
