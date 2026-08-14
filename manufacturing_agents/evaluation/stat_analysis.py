@@ -1,5 +1,5 @@
 """
-Statistical Analysis for ManufacAI -- Q1 Journal Paper
+Statistical Analysis for ManufacAI
 ======================================================
 Tests performed:
   1. Friedman test          -- omnibus across k>=3 methods (non-parametric RM-ANOVA)
